@@ -1,0 +1,216 @@
+"critical","viol_code","viol_desc","n_violations","pct_violations","n_restaurants","pct_restaurants"
+"Not Critical","10F","non-food contact surface or equipment made of unacceptable material, not kept clean, or not properly sealed, raised, spaced or movable to allow accessibility for cleaning on all sides, above and underneath the unit.",40678,14.2,21703,69.0
+"Not Critical","08A","establishment is not free of harborage or conditions conducive to rodents, insects or other pests.",24699,8.6,14082,44.8
+"Not Critical","10B","anti-siphonage or back-flow prevention device not provided where required; equipment or floor not properly drained; sewage disposal system in disrepair or not functioning properly. condensation or liquid waste improperly disposed of.",18751,6.5,13363,42.5
+"Critical","06C","food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. condiments not in single-service containers or dispensed directly by the vendor.",18282,6.4,12945,41.1
+"Critical","06D","food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",18484,6.4,12748,40.5
+"Critical","02G","cold tcs food item held above 41 °f; smoked or processed fish held above 38 °f; intact raw eggs held above 45 °f; or reduced oxygen packaged (rop) tcs foods held above required temperatures except during active necessary preparation.",18757,6.5,12334,39.2
+"Critical","02B","hot tcs food item not held at or above 140 °f.",15281,5.3,9863,31.3
+"Critical","04L","evidence of mice or live mice in establishment's food or non-food areas.",13493,4.7,8342,26.5
+"Critical","04N","filth flies or food/refuse/sewage associated with (frsa) flies or other nuisance pests in establishment’s food and/or non-food areas. frsa flies include house flies, blow flies, bottle flies, flesh flies, drain flies, phorid flies and fruit flies.",11269,3.9,8182,26.0
+"Not Critical","10G","dishwashing and ware washing: cleaning and sanitizing of tableware, including dishes, utensils, and equipment deficient.",7453,2.6,6204,19.7
+"Critical","04A","food protection certificate (fpc) not held by manager or supervisor of food operations.",7551,2.6,5389,17.1
+"Critical","04H","raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with haccp plan.",6232,2.2,5238,16.6
+"Critical","06F","wiping cloths not stored clean and dry, or in a sanitizing solution, between uses.",5319,1.9,4689,14.9
+"Critical","05D","no hand washing facility in or adjacent to toilet room or within 25 feet of a food preparation, food service or ware washing area. hand washing facility not accessible, obstructed or used for non-hand washing purposes. no hot and cold running water or water at inadequate pressure. no soap or acceptable hand-drying device.",5459,1.9,4682,14.9
+"Critical","06E","sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",5138,1.8,4486,14.3
+"Not Critical","08C","pesticide not properly labeled or used by unlicensed individual. pesticide, other toxic chemical improperly used/stored. unprotected, unlocked bait station used.",4984,1.7,4315,13.7
+"Critical","06A","personal cleanliness is inadequate. outer garment soiled with possible contaminant. effective hair restraint not worn where required. jewelry worn on hands or arms. fingernail polish worn or fingernails not kept clean and trimmed.",4665,1.6,4136,13.1
+"Not Critical","09C","design, construction, materials used or maintenance of food contact surface improper. surface not easily cleanable, sanitized and maintained.",4222,1.5,3768,12.0
+"Critical","04M","live roaches in facility's food or non-food area.",5019,1.7,3634,11.6
+"Not Critical","10H","single service article not provided. single service article reused or not protected from contamination when transported, stored, dispensed. drinking straws not completely enclosed in wrapper or dispensed from a sanitary device.",3715,1.3,3393,10.8
+"Not Critical","09B","thawing procedure improper.",2802,1.0,2533,8.1
+"Not Critical","09E","wash hands sign not posted near or above hand washing sink.",2409,0.8,2294,7.3
+"Critical","02H","after cooking or removal from hot holding, tcs food not cooled by an approved method whereby the internal temperature is reduced from 140 °f to 70 °f or less within 2 hours, and from 70 °f to 41 °f or less within 4 additional hours.",2598,0.9,2292,7.3
+"Not Critical","10E","accurate thermometer not provided or properly located in refrigerated, cold storage or hot holding equipment",2303,0.8,2216,7.0
+"Critical","04K","evidence of rats or live rats in establishment's food or non-food areas.",2710,0.9,2060,6.5
+"Not Critical","20-04","“choking first aid” poster not posted. “alcohol and pregnancy” warning sign not posted. resuscitation equipment: exhaled air resuscitation masks (adult & pediatric), latex gloves, sign not posted.",2174,0.8,2043,6.5
+"Not Critical","28-06","contract with a pest management professional not in place. record of extermination activities not kept on premises.",2125,0.7,1923,6.1
+"Critical","04J","properly scaled and calibrated thermometer or thermocouple not provided or not readily accessible in food preparation and hot/cold holding areas to measure temperatures of tcs foods during cooking, cooling, reheating, and holding.",2045,0.7,1883,6.0
+"Not Critical","20-08","failure to post or conspicuously post healthy eating information",1854,0.6,1796,5.7
+"Not Critical","20-06","current letter grade or grade pending card not posted",2214,0.8,1711,5.4
+"Not Critical","08B","garbage receptacle not pest or water resistant, with tight-fitting lids, and covered except while in active use. garbage receptacle and cover not cleaned after emptying and prior to reuse. garbage, refuse and other solid and liquid waste not collected, stored, removed and disposed of so as to prevent a nuisance.",1693,0.6,1631,5.2
+"Not Critical","10D","mechanical or natural ventilation not provided, inadequate, improperly installed, in disrepair or fails to prevent and control excessive build-up of grease, heat, steam condensation, vapors, odors, smoke or fumes.",1648,0.6,1512,4.8
+"Critical","03A","food, prohibited, from unapproved or unknown source, home canned or home prepared. animal slaughtered, butchered or dressed (eviscerated, skinned) in establishment. reduced oxygen packaged (rop) fish not frozen before processing. rop food prepared on premises transported to another site.",1255,0.4,1120,3.6
+"Critical","06B","tobacco or electronic cigarette use, eating, or drinking from open container in food preparation, food storage or dishwashing area.",1112,0.4,1068,3.4
+"Not Critical","10A","toilet facility not maintained or provided with toilet paper, waste receptacle or self-closing door.",1056,0.4,1003,3.2
+"Not Critical","19-06","providing single-use, non-compostable plastic straws to customers without customer request (including providing such straws at a self-serve station)",1027,0.4,982,3.1
+"Critical","04C","food worker/food vendor does not use utensil or other barrier to eliminate bare hand contact with food that will not receive adequate additional heat treatment.",983,0.3,948,3.0
+"Critical","05H","no approved written standard operating procedure for avoiding contamination by refillable returnable containers.",993,0.3,887,2.8
+"Critical","05F","insufficient or no hot holding, cold storage or cold holding equipment provided to maintain time/temperature control for safety foods (tcs) at required temperatures",925,0.3,853,2.7
+"Not Critical","20-01","allergen or intolerance notice not translated into common language when required",746,0.3,721,2.3
+"Not Critical","28-01","nuisance created or allowed to exist. facility not free from unsafe, hazardous, offensive or annoying condition.",648,0.2,615,2.0
+"Critical","06C","food, supplies, and equipment not protected from potential source of contamination during storage, preparation, transportation, display or service.",573,0.2,537,1.7
+"Not Critical","28-05","food adulterated or misbranded. adulterated or misbranded food possessed, being manufactured, produced, packed, sold, offered for sale, delivered or given away",530,0.2,459,1.5
+"Critical","05C","food contact surface, refillable, reusable containers, or equipment improperly constructed, placed or maintained. unacceptable material used. culinary sink or other acceptable method not provided for washing food.",504,0.2,454,1.4
+"Not Critical","19-10","failure to display required signage about plastic straw availability",460,0.2,454,1.4
+"Not Applicable","16-02","the original nutrition fact labels or ingredient label for a cooking oil, shortening or margarine or food item sold in bulk, or acceptable manufacturer’s documentation not maintained on site.",450,0.2,433,1.4
+"Critical","04O","live animal other than fish in tank or service animal present in facility’s food or non-food area.",435,0.2,393,1.2
+"Critical","03I","juice packaged on premises with no or incomplete label, no warning statement",354,0.1,295,0.9
+"Not Critical","10F","non-food contact surface improperly constructed. unacceptable material used. non-food contact surface or equipment improperly maintained and/or not properly sealed, raised, spaced or movable to allow accessibility for cleaning on all sides, above and underneath the unit.",414,0.1,291,0.9
+"Critical","02C","hot tcs food item that has been cooked and cooled is being held for service without first being reheated to 165º f or above within 2 hours.",300,0.1,290,0.9
+"Not Critical","19-07","failure to maintain a sufficient supply of single-use, non-compostable plastic straws.",280,0.1,276,0.9
+"Critical","05A","sewage disposal system is not provided, improper, inadequate or unapproved.",272,0.1,262,0.8
+"Not Critical","18-11","food protection certificate not available for inspection",261,0.1,257,0.8
+"Not Critical","28-03","lighting fixture located over, by or within food storage, preparation, service or display facility, and facility where utensils and equipment are cleaned and stored, which may shatter due to extreme heat, temperature changes or accidental contact; not fitted with shatterproof bulb or shielded and encased, with end caps or other device.",256,0.1,250,0.8
+"Not Applicable","16-03","caloric content not posted on menus, menu boards or food tags, in a food service establishment that is 1 of 15 or more outlets operating the same type of business nationally under common ownership or control, or as a franchise or doing business under the same name, for each menu item that is served in portions, the size and content of which are standardized.",286,0.1,247,0.8
+"Not Critical","08A","facility not vermin proof. harborage or conditions conducive to attracting vermin to the premises and/or allowing vermin to exist.",354,0.1,235,0.7
+"Critical","02F","meat, fish, molluscan shellfish, unpasteurized raw shell eggs, poultry or other tcs offered or served raw or undercooked and written notice not provided to consumer.",243,0.1,231,0.7
+"Critical","04F","food preparation area, food storage area, or other area used by employees or patrons, contaminated by sewage or liquid waste.",231,0.1,223,0.7
+"Critical","02A","time/temperature control for safety (tcs) food not cooked to required minimum internal temperature. • poultry, poultry parts, ground and comminuted poultry, all stuffing containing poultry, meats, fish or ratites to or above 165 °f for 15 seconds with no interruption of the cooking process • ground meat, and food containing ground and comminuted meat, to or above 158 °f for 15 seconds with no interruption of the cooking process, except per individual customer request • pork, any food containing pork to or above 150 °f for 15 seconds • mechanically tenderized or injected meats to or above 155 °f. • whole meat roasts and beef steak to or above required temperature and time except per individual customer request • raw animal foods cooked in microwave to or above165 °f, covered, rotated or stirred • all other foods to or above 140 °f for 15 seconds; shell eggs to or above 145 °f for 15 seconds except per individual customer request.",224,0.1,219,0.7
+"Critical","06A","personal cleanliness is inadequate. outer garment soiled with possible contaminant. effective hair restraint not worn where required. jewelry is worn on hands or arms. fingernail polish worn or fingernails not kept clean and trimmed.",219,0.1,215,0.7
+"Critical","03B","shellfish not from approved source, not or improperly tagged/labeled; tags not retained for 90 days.",221,0.1,214,0.7
+"Critical","04E","toxic chemical or pesticide improperly stored or used such that food contamination may occur.",208,0.1,204,0.6
+"Not Critical","10C","lighting inadequate; permanent lighting not provided in food preparation areas, ware washing areas, and storage rooms. shatterproof bulb or shield to prevent broken glass from falling into food or onto surfaces, not installed.",206,0.1,197,0.6
+"Critical","05E","toilet facility not provided for employees or for patrons when required. shared patron-employee toilet accessed through kitchen, food prep or storage area or utensil washing area.",223,0.1,181,0.6
+"Not Critical","28-04","equipment used for rop not approved by the department",181,0.1,176,0.6
+"Critical","04L","evidence of mice or live mice present in facility's food and/or non-food areas.",230,0.1,153,0.5
+"Critical","06G","haccp plan not approved or approved haccp plan not maintained on premises.",152,0.1,147,0.5
+"Critical","02I","tcs food removed from cold holding or prepared from or combined with ingredients at room temperature not cooled by an approved method to 41 °f or below within 4 hours.",147,0.1,144,0.5
+"Not Applicable","15-27","sign prohibiting smoking or using electronic cigarettes not conspicuously posted.",147,0.1,144,0.5
+"Critical","06C","food not protected from potential source of contamination during storage, preparation, transportation, display or service.",172,0.1,142,0.5
+"Not Critical","10B","plumbing not properly installed or maintained; anti-siphonage or backflow prevention device not provided where required; equipment or floor not properly drained; sewage disposal system in disrepair or not functioning properly.",171,0.1,138,0.4
+"Critical","04D","food worker/food vendor does not wash hands thoroughly after using the toilet, or after coughing, sneezing, smoking, eating, preparing raw foods or otherwise contaminating hands or does not change gloves when required; worker fails to refrain from smoking or being fully clothed in clean outer garments.",134,0.0,134,0.4
+"Critical","04P","food containing a prohibited substance held, kept, offered, prepared, processed, packaged, or served.",144,0.1,126,0.4
+"Not Applicable","15-21","flavored tobacco products sold, offered for sale",139,0.0,122,0.4
+"Critical","03C","unclean or cracked whole eggs or unpasteurized liquid, frozen or powdered eggs kept or used.",122,0.0,121,0.4
+"Not Applicable","16-04","required succinct nutritional statements not posted on menu(s) for adults and children (2,000 calories per day for adults)",138,0.0,120,0.4
+"Not Applicable","16-06","additional nutritional information statement not posted, or additional nutritional information not provided",133,0.0,120,0.4
+"Critical","04N","filth flies or food/refuse/sewage-associated (frsa) flies present in facility’s food and/or non-food areas. filth flies include house flies, little house flies, blow flies, bottle flies and flesh flies. food/refuse/sewage-associated flies include fruit flies, drain flies and phorid flies.",149,0.1,110,0.3
+"Not Critical","19-05","providing single-use plastic stirrers or single-use plastic splash sticks.",109,0.0,109,0.3
+"Critical","05B","harmful noxious gas or vapor detected. carbon monoxide (co) level exceeds nine (9) ppm",110,0.0,106,0.3
+"Not Applicable","15-37","workplace sfaa policy not prominently posted in workplace.",105,0.0,105,0.3
+"Critical","02G","cold food item held above 41º f (smoked fish and reduced oxygen packaged foods above 38 ºf) except during necessary preparation.",125,0.0,104,0.3
+"Critical","04A","food protection certificate not held by supervisor of food operations.",124,0.0,88,0.3
+"Critical","02B","hot food item not held at or above 140º f.",102,0.0,87,0.3
+"Not Critical","20-05","current letter grade or grade pending card not conspicuously posted or visible to passersby",91,0.0,87,0.3
+"Not Applicable","15-42","failure to make a good faith effort to inform smokers or electronic cigarette users of smoke-free air act (sfaa) prohibitions",93,0.0,85,0.3
+"Not Critical","10H","proper sanitization not provided for utensil ware washing operation.",93,0.0,82,0.3
+"Critical","05D","hand washing facility not provided in or near food preparation area and toilet room. hot and cold running water at adequate pressure to enable cleanliness of employees not provided at facility. soap and an acceptable hand-drying device not provided.",61,0.0,60,0.2
+"Critical","06A","personal cleanliness inadequate. outer garment soiled with possible contaminant. effective hair restraint not worn in an area where food is prepared.",62,0.0,58,0.2
+"Not Critical","08C","pesticide use not in accordance with label or applicable laws. prohibited chemical used/stored. open bait station used.",56,0.0,52,0.2
+"Not Critical","09C","food contact surface not properly maintained.",56,0.0,50,0.2
+"Not Applicable","15-39","ashtray present in smoke-free area.",56,0.0,50,0.2
+"Critical","04M","live roaches present in facility's food and/or non-food areas.",70,0.0,49,0.2
+"Not Applicable","15-01","smoking or electronic cigarette use allowed in prohibited area",51,0.0,45,0.1
+"Not Critical","20-01","food allergy information poster not conspicuously posted where food is being prepared or processed by food workers.",46,0.0,44,0.1
+"Not Applicable","16-08","sodium warning icon not posted on menus, menu boards or food tags for food items that contain 2300mg or more of sodium in a food service establishment that is 1 of 15 or more outlets operating the same type of business nationally under common ownership or control, or as a franchise or doing business under the same name, for each menu item that is served in portions, the size and content of which are standardized",46,0.0,43,0.1
+"Critical","03E","no or inadequate potable water supply. water or ice not potable or from unapproved source. bottled water not ny state certified. cross connection in potable water supply system.",44,0.0,42,0.1
+"Critical","04J","appropriately scaled metal stem-type thermometer or thermocouple not provided or used to evaluate temperatures of potentially hazardous foods during cooking, cooling, reheating and holding.",40,0.0,36,0.1
+"Critical","06F","wiping cloths soiled or not stored in sanitizing solution.",38,0.0,36,0.1
+"Not Critical","19-04","expanded polystyrene (eps) single service article not designated as a recyclable material.",36,0.0,35,0.1
+"Not Critical","19-10","failure to display required signage about plastic straw availability.",34,0.0,34,0.1
+"Not Critical","10I","single service item reused, improperly stored, dispensed; not used when required.",36,0.0,33,0.1
+"Not Applicable","16-10","sodium warning statement not posted conspicuously at the point of purchase. “warning: [icon image] indicates that the sodium (salt) content of this item is higher than the total daily recommended limit (2300 mg). high sodium intake can increase blood pressure and risk of heart disease and stroke.”",34,0.0,33,0.1
+"Critical","05H","written standard operating procedure (sop) approved by the department for refillable, reusable containers not available at the time of inspection. container construction improper",32,0.0,31,0.1
+"Critical","02H","food not cooled by an approved method whereby the internal product temperature is reduced from 140º f to 70º f or less within 2 hours, and from 70º f to 41º f or less within 4 additional hours.",30,0.0,30,0.1
+"Not Critical","10J","hand wash sign not posted",30,0.0,29,0.1
+"Not Applicable","15-22","original label for smoking products sold or offered for sale.",33,0.0,29,0.1
+"Critical","02D","commercially processed pre-cooked tcs in hermetically sealed containers and precooked tcs in intact packages from non-retail food processing establishments not heated to 140 °f within 2 hours of removal from container or package.",28,0.0,28,0.1
+"Not Critical","09D","food service operation occurring in room or area used as living or sleeping quarters.",30,0.0,28,0.1
+"Not Critical","20-06","current letter grade or grade pending card not posted.",28,0.0,28,0.1
+"Not Critical","09B","thawing procedures improper.",26,0.0,26,0.1
+"Not Critical","10D","mechanical or natural ventilation system not provided, improperly installed, in disrepair and/or fails to prevent excessive build-up of grease, heat, steam condensation vapors, odors, smoke, and fumes.",25,0.0,25,0.1
+"Not Applicable","15F6","workplace sfaa policy not prominently posted in workplace",25,0.0,25,0.1
+"Not Critical","18-14","order or notice posted or required to be posted by the department mutilated, obstructed or removed.",23,0.0,23,0.1
+"Critical","04C","food worker does not use proper utensil to eliminate bare hand contact with food that will not receive adequate additional heat treatment.",22,0.0,21,0.1
+"Not Critical","18-12","document issued by the board of health, commissioner or department reproduced or altered. false, untrue or misleading statement or document made to, submitted or filed with the department",21,0.0,21,0.1
+"Not Critical","28-07","unapproved outdoor, street or sidewalk cooking.",22,0.0,21,0.1
+"Not Critical","20F","current letter grade sign not posted.",24,0.0,19,0.1
+"Critical","02A","time/temperature control for safety (tcs) food not cooked to required minimum internal temperature. • poultry, poultry parts, ground and comminuted poultry, all stuffing containing poultry, meats, fish or ratites to or above 165 °f for 15 seconds with no interruption of the cooking process • ground meat, and food containing ground and comminuted meat, to or above 158 °f for 15 seconds with no interruption of the cooking process, except per individual customer request• pork, any food containing pork to or above 150 °f for 15 seconds• mechanically tenderized or injected meats to or above 155 °f.• whole meat roasts and beef steak to or above required temperature and time except per individual customer request• raw animal foods cooked in microwave to or above165 °f, covered, rotated or stirred • all other foods to or above 140 °f for 15 seconds; shell eggs to or above 145 °f for 15 seconds except per individual customer request.",18,0.0,18,0.1
+"Critical","07A","duties of an officer of the department interfered with or obstructed.",17,0.0,17,0.1
+"Critical","04K","evidence of rats or live rats present in facility's food and/or non-food areas.",20,0.0,16,0.1
+"Not Critical","10E","accurate thermometer not provided in refrigerated or hot holding equipment.",16,0.0,16,0.1
+"Not Critical","18-13","failure to comply with an order of the board of health, commissioner or department.",15,0.0,15,0.0
+"Not Critical","20D","“choking first aid” poster not posted. “alcohol and pregnancy” warning sign not posted. resuscitation equipment: exhaled air resuscitation masks (adult & pediatric), latex gloves, sign not posted.",15,0.0,15,0.0
+"Critical","03A","food from unapproved or unknown source or home canned. reduced oxygen packaged (rop) fish not frozen before processing; or rop foods prepared on premises transported to another site.",15,0.0,14,0.0
+"Critical","05H","no facilities available to wash, rinse and sanitize utensils and/or equipment.",16,0.0,14,0.0
+"Critical","04F","food, food preparation area, food storage area, or other area used by employees or patrons, contaminated by sewage or liquid waste.",11,0.0,11,0.0
+"Critical","05F","insufficient or no refrigerated or hot holding equipment to keep potentially hazardous foods at required temperatures.",11,0.0,11,0.0
+"Not Critical","19-11","providing compostable plastic straws to be used outside of the food establishment’s premises; failure to appropriately dispose of compostable plastic straws; failure to maintain required bins for disposal of compostable plastic straws.",11,0.0,11,0.0
+"Critical","06B","tobacco use, eating, or drinking from open container in food preparation, food storage or dishwashing area observed.",10,0.0,10,0.0
+"Not Critical","09A","canned food product observed dented and not segregated from other consumable food items.",9,0.0,9,0.0
+"Not Critical","10A","toilet facility not maintained and provided with toilet paper, waste receptacle and self-closing door.",10,0.0,9,0.0
+"Not Applicable","15E2","flavored tobacco products sold or offered for sale",11,0.0,9,0.0
+"Not Critical","20-07","letter grade or grade pending card removed, destroyed, modified, obscured, or otherwise tampered with",9,0.0,9,0.0
+"Not Critical","20A","food allergy information poster not conspicuously posted where food is being prepared or processed by food workers.",9,0.0,9,0.0
+"Critical","04B","food worker or vendor working or is knowingly or negligently permitted to work in fse while afflicted with infected wound or reportable communicable disease. no spitting allowed. spitting anywhere in the establishment is prohibited.",8,0.0,8,0.0
+"Not Critical","19-08","failure to provide a single-use, non-compostable plastic straw upon request.",8,0.0,8,0.0
+"Critical","03G","raw fruit or vegetable not properly washed prior to cutting or serving.",8,0.0,7,0.0
+"Not Applicable","16-11","prohibited drink listed on children's meal menu",7,0.0,7,0.0
+"Not Applicable","16B","the original nutritional fact labels and/or ingredient label for a cooking oil, shortening or margarine or food item sold in bulk, or acceptable manufacturer’s documentation not maintained on site.",8,0.0,7,0.0
+"Not Critical","22C","bulb not shielded or shatterproof, in areas where there is extreme heat, temperature changes, or where accidental contact may occur.",6,0.0,6,0.0
+"Critical","04E","toxic chemical improperly labeled, stored or used such that food contamination may occur.",5,0.0,5,0.0
+"Critical","05C","design, construction, materials used or maintenance of food contact surface improper. surface not easily cleanable, sanitized and maintained. culinary sink or other acceptable method not provided for washing food.",5,0.0,5,0.0
+"Not Applicable","15-32","warning sign re dangers of hookah smoking not posted at or on each public entryway to non-tobacco hookah establishment (nthe) patron",5,0.0,5,0.0
+"Not Applicable","16-01","a food containing artificial trans-fat, with 0.5 grams or more of trans fat per serving, is being stored, distributed, held for service, used in preparation of a menu item, or served.",5,0.0,5,0.0
+"Critical","02C","hot food item that has been cooked and refrigerated is being held for service without first being reheated to 165º f or above within 2 hours.",4,0.0,4,0.0
+"Critical","02I","food prepared from ingredients at ambient temperature not cooled to 41º f or below within 4 hours.",4,0.0,4,0.0
+"Critical","03B","shellfish not from approved source, improperly tagged/labeled; tags not retained for 90 days.",4,0.0,4,0.0
+"Critical","03D","food package (including canned food product or hermetically sealed container) not in good condition to the degree contents are not suitable for human consumption. package is swollen, leaking or rusted, without “do not use” label or not segregated from consumable food items.",4,0.0,4,0.0
+"Critical","03F","unpasteurized milk or milk product (except certain aged cheese) served.",4,0.0,4,0.0
+"Critical","05C","food contact surface improperly constructed or located. unacceptable material used.",5,0.0,4,0.0
+"Not Critical","08B","covered garbage receptacle not provided or inadequate, except that garbage receptacle may be uncovered during active use. garbage storage area not properly constructed or maintained; grinder or compactor dirty.",4,0.0,4,0.0
+"Not Applicable","15F7","sign prohibiting smoking or using electronic cigarettes not conspicuously posted",4,0.0,4,0.0
+"Not Critical","19-01","organics mixed with non-organic material",4,0.0,4,0.0
+"Not Critical","20-02","failure to conspicuously post a hyperlink to the department’s inspection lookup tool as required.",4,0.0,4,0.0
+"Not Critical","22A","nuisance created or allowed to exist. facility not free from unsafe, hazardous, offensive or annoying conditions.",4,0.0,4,0.0
+"Not Critical","22G","sale or use of certain expanded polystyrene items restricted",4,0.0,4,0.0
+"Critical","04I","non-tcs food that has been served to the public being re-served. (does not apply to wrapped foods where the wrapper seal has not been broken or opened).",3,0.0,3,0.0
+"Critical","04K","appropriately scaled metal stem-type thermometer not provided ore used to evaluate temperatures of potentially hazardous foods during cooking, cooling, reheating and holding.",4,0.0,3,0.0
+"Critical","04O","live animals other than fish in tank or service animal present in facility's food and/or non-food areas.",4,0.0,3,0.0
+"Critical","05D","hand washing facility not provided in or near food preparation area and toilet room. hot and cold running water at adequate pressure not provide at facility. soap and an acceptable hand-drying device not provided.",4,0.0,3,0.0
+"Not Critical","08A","facility not vermin proof. harborage or conditions conducive to vermin exist.",9,0.0,3,0.0
+"Not Critical","10C","lighting inadequate",3,0.0,3,0.0
+"Not Critical","10G","non-food contact surface improperly constructed. unacceptable material used. non-food contact surface or equipment improperly maintained.",8,0.0,3,0.0
+"Not Applicable","15F1","ashtrays in smoke-free area",3,0.0,3,0.0
+"Not Applicable","15F2","operator failed to make a good faith effort to inform smokers or users of electronic cigarettes of the sfaa",3,0.0,3,0.0
+"Not Applicable","15L","smoke free workplace smoking policy inadequate, not posted, not provided to employees.",3,0.0,3,0.0
+"Critical","18-01","current valid permit, registration or other authorization to operate a food service establishment (fse) or non-retail food processing establishment (nrfp) not available.",3,0.0,3,0.0
+"Not Critical","18-08","permit not conspicuously displayed.",3,0.0,3,0.0
+"Not Critical","18F","permit not conspicuously displayed.",3,0.0,3,0.0
+"Not Critical","19-02","organics containers not labeled",3,0.0,3,0.0
+"Critical","02G","cold food held above 41f (smoked fish above 38f) except during necessary preparation.",6,0.0,2,0.0
+"Critical","03E","potable water supply inadequate. water or ice not potable or from unapproved source. cross connection in potable water supply system observed.",2,0.0,2,0.0
+"Critical","04F","food, food preparation area, food storage area, area used by employees or patrons, contaminated by sewage or liquid waste.",2,0.0,2,0.0
+"Critical","04N","evidence of roaches or live roaches present in facility's food and/or non-food areas.",2,0.0,2,0.0
+"Critical","04O","evidence of flying insects or live flying insects present in facility's food and/or non-food areas.",4,0.0,2,0.0
+"Critical","05A","sewage disposal system improper or unapproved.",2,0.0,2,0.0
+"Critical","06H","records and logs not maintained to show that approved haccp plan has been properly implemented.",2,0.0,2,0.0
+"Critical","06I","food not labeled in accordance with the approved haccp plan",2,0.0,2,0.0
+"Not Critical","09B","milk or milk product undated, improperly dated or expired.",2,0.0,2,0.0
+"Not Critical","09D","food contact surface not properly maintained.",2,0.0,2,0.0
+"Not Critical","10B","plumbing not properly installed or maintained: anti-siphonage or backflow prevention device not provide wher required: equipment or floor not properly drained: sewage disposal system in disrepair or not functioning properly.",8,0.0,2,0.0
+"Not Critical","10C","lighting inadequate. fixture not shielded.",4,0.0,2,0.0
+"Not Critical","10K","immersion basket not provided, used or of incorrect size. incorrect manual technique. test kit and thermometer not provide or used. improper drying practices.",3,0.0,2,0.0
+"Not Critical","10M","wash hands sign not posted at hand wash facility.",3,0.0,2,0.0
+"Not Applicable","15-17","sale of tobacco products, herbal cigarettes, liquid nicotine, shisha, rolling papers or smoking paraphernalia to minors prohibited",2,0.0,2,0.0
+"Not Applicable","15-33","warning sign re dangers of hookah smoking not posted in each room or area of non-tobacco hookah establishment (nthe) where smoking is allowed",2,0.0,2,0.0
+"Not Applicable","15A1","no smoking permitted in an area where it is prohibited",2,0.0,2,0.0
+"Not Applicable","16A","cooking oil, shortening, margarine that contains 0.5 grams or more of artificial trans fat",2,0.0,2,0.0
+"Not Critical","18I","choking first aid poster not posted. alcohol and pregnancy warning sign not posted. latex gloves, sign not posted. inspection report sign not posted.",3,0.0,2,0.0
+"Not Critical","19-03","failure to post signage in organics collection area.",2,0.0,2,0.0
+"Not Critical","22F","misbranded and labeling",2,0.0,2,0.0
+"Critical","02A","food not cooked to required minimum temperature.",1,0.0,1,0.0
+"Critical","02B","hot food not held at or above 140f degree",2,0.0,1,0.0
+"Critical","04M","evidence of mice or live mice present in facility's food and/or non-food areas.",5,0.0,1,0.0
+"Critical","05E","insufficient or no refrigerated or hot holding equipment to keep potentially hazardous foods at required temperatures.",1,0.0,1,0.0
+"Critical","06A","personal cleanliness inadequate. clean outer garments, effective hair restraint not worn.",2,0.0,1,0.0
+"Critical","06D","food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occured.",1,0.0,1,0.0
+"Critical","07A","duties of an officer of the department interfere with or obstructed.",2,0.0,1,0.0
+"Not Critical","09A","canned food product observed severly dented.",1,0.0,1,0.0
+"Not Applicable","15-26","no smoking sign not posted with ashtrays in hotel or motels, or at hotel or motels entrances.",1,0.0,1,0.0
+"Not Applicable","15-36","sign prohibiting entry of persons under 21 years of age not posted at public entryway to non-tobacco hookah establishment (nthe)",1,0.0,1,0.0
+"Not Applicable","15I","“no smoking” and/or “smoking permitted” sign not conspicuously posted. health warning not present on “smoking permitted” sign.",1,0.0,1,0.0
+"Not Applicable","15K","operator failed to make good faith effort to inform smokers of the smoke-free act prohibition of smoking.",1,0.0,1,0.0
+"Not Applicable","15S","flavored tobacco products sold or offered for sale",1,0.0,1,0.0
+"Not Applicable","16-09","sodium warning icon posted on menus, menu boards or food tags for food items that contain 2300mg or more of sodium is not a black and white equilateral triangle; or the equilateral triangle is not as wide as it is tall, or is not equal in height to the largest letter in the food item’s name, as displayed on the menu, menu board, or tag.",1,0.0,1,0.0
+"Not Applicable","16B","the original nutritional fact labels and/or ingredients label is not maintained on site",1,0.0,1,0.0
+"Not Critical","18C","notice of the department of board of health mutilated, obstructed, or removed.",1,0.0,1,0.0
+"Not Critical","18D","failure to comply with an order of the board of health, commissioner, or department.",1,0.0,1,0.0
+"Not Critical","18G","manufacture of frozen dessert not authorized on food service establishment permit. milk or milk product undated, improperly dated or expired.",1,0.0,1,0.0
+"Not Critical","19-01","organics containers not provided",1,0.0,1,0.0
+"Not Critical","20-03","food allergy poster not approved by the department of health and mental hygiene.",1,0.0,1,0.0
+"Not Critical","20E","letter grade or grade pending card not conspicuously posted and visible to passersby.",1,0.0,1,0.0
+"Not Critical","22E","rop processing equipment not approved by dohmh.",1,0.0,1,0.0
+"Not Critical","99B","other general",1,0.0,1,0.0

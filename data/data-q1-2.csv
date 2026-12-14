@@ -1,0 +1,7 @@
+"boro","n_graded_inspections","freq_a","freq_b","freq_c","n_critical_median","n_critical_mean"
+"Manhattan",19453,89.0,7.2,3.8,1.0,1.76
+"Brooklyn",13149,87.7,8.0,4.3,1.0,1.82
+"Queens",11696,84.6,9.9,5.5,2.0,2.00
+"Bronx",4872,85.7,10.1,4.2,1.0,1.81
+"Staten Island",1753,88.5,8.6,3.0,1.0,1.83
+"Unknown",51,90.2,5.9,3.9,1.0,1.63
