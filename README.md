@@ -25,12 +25,16 @@ The estimated savings depend on how many actual applicants qualify. A pilot woul
 
 ## Rerun the analysis
 
-Use the November 8, 2026 data snapshot to reproduce the submitted figures. A fresh export from NYC Open Data can produce different results. The full Excel and Power BI refresh also requires the team's workbook, `Team5_Impact_Model.xlsx`.
+- [Download the original data snapshot (Nov 8, 2026)](https://github.com/sysakm/cleanplate_delivery/releases/download/v1.0/nyc_restaurant_inspections_2026-11-08.zip). Extract `nyc_restaurant_inspections.csv` into `data/`.
+- [Download the Excel impact model](https://github.com/sysakm/cleanplate_delivery/releases/download/v1.0/Team5_Impact_Model.xlsx). Place the workbook in the project root, next to `Team5_Notebook.ipynb`.
 
-1. Place the original `nyc_restaurant_inspections.csv` in `data/`. From the repository root, run the notebook in Jupyter with Python, pandas, and NumPy to generate the cleaned tables.
+Use the November 8, 2026 data snapshot to reproduce the submitted figures. A fresh export from NYC Open Data can produce different results.
+
+1. From the repository root, run the notebook in Jupyter with Python, pandas, and NumPy to generate the cleaned tables in `data/`.
 2. Create `restaurant_inspection_rows` in PostgreSQL using the SQL script. Import `data/rows_clean.csv` as a UTF-8 CSV with a header and verify that the table contains 295,002 rows.
 3. Run the analysis queries and save the results in order as `data/data-q1-1.csv`, `data/data-q1-2.csv`, `data/data-q2.csv`, and `data/data-q3.csv`.
-4. Open `Team5_Impact_Model.xlsx` from the repository root and refresh its data connections. In Power BI Desktop, point the report's Excel data source to that local workbook and refresh the report.
+4. Open the locally saved workbook in desktop Excel for Windows. The formula `CELL("filename", $A$1)` in `Config!B1` lets Power Query locate the workbook's folder and read the CSV files from its `data/` subfolder. If `Config!B1` still shows a previous location, press `F9` to recalculate. Then select **Data → Refresh All** and save the workbook.
+5. In Power BI Desktop, point the report's Excel data source to that local workbook and refresh the report.
 
 The [original submission notes](docs/Team5_README.pdf) include more detail on the cleaning steps and pgAdmin import.
 
